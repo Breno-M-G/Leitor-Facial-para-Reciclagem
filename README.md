@@ -8,14 +8,15 @@ Projeto de Extensão (PEI) focado em gamificar a coleta seletiva através de rec
 
 ### 1. Introdução e Expectativas
 
-. Apresentação: [Seu Nome/Grupo], 
-alunos do curso de Análise e Desenvolvimento de Sistemas da Multivix Este projeto visa unir tecnologia e sustentabilidade através da inovação.
+. Apresentação: **Alan Pathelly, Breno Goularte, Higor Messias, Luiz Sergio,
+Ronaldo Rissari, Davi Rodrigues, Maikon Cesar**
+alunos do curso de Análise e Desenvolvimento de Sistemas da Multivix, apresentam este projeto  que visa unir tecnologia e sustentabilidade através da inovação.
 
 . Expectativas: Inicialmente, esperava-se que o uso de reconhecimento facial pudesse gamificar a reciclagem, tornando o processo mais atraente para a comunidade local.
 
 ### 2. Diagnóstico da Situação-Problema
    
-. O Problema: Identificamos que a falta de engajamento na separação de resíduos em [Nome da sua Região/Polo] ocorre devido à falta de incentivos claros.
+. O Problema: Identificamos que a falta de engajamento na separação de resíduos ocorre devido à falta de incentivos claros.
 
 . Pergunta-chave: Como a tecnologia de reconhecimento facial pode ser usada para identificar usuários e validar o descarte correto de materiais recicláveis em pontos de coleta?
 
